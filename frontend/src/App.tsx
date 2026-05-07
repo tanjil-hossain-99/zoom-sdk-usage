@@ -9,7 +9,7 @@ ZoomMtg.preLoadWasm();
 ZoomMtg.prepareWebSDK();
 
 function App() {
-  const authEndpoint = "http://192.168.1.24:4000" //"http://localhost:4000";
+  const authEndpoint = "https://zoom-sdk-usage.onrender.com/" //"http://localhost:4000";
 
   // Placeholder until we implement real “host already joined” detection.
   // When true: disable Host and force Participant.
